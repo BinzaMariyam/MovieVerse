@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "title": "Dune: Part Three",
+    "genre": "Sci-Fi",
+    "year": 2026,
+    "rating": 8.5,
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6OB1iOMPmmdTypHN0eDFK9WbpnpL8G1Fiy-sEXeEeUg&s=10"
+  },
+  {
+    "id": 2,
+    "title": "Avengers: Doomsday",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 8.5,
+    "poster": "https://d20w5hdixjnjdu.cloudfront.net/content/blog/auto/avengers-doomsday-age-rating-is-it-okay-for-kids-featured-0b6baa43.webp"
+  },
+  {
+    "id": 3,
+    "title": "Wake Up Sid",
+    "genre": "Romance",
+    "year": 2009,
+    "rating": 7.6,
+    "poster": "https://images.moviebuff.com/1ca5830e-4855-489e-94d1-c2ec855cbbac?w=1000"
+  },
+  {
+    "id": 4,
+    "title": "Dear Zindagi",
+    "genre": "Romance",
+    "year": 2016,
+    "rating": 7.4,
+    "poster": "https://images.static-bluray.com/movies/covers/173062_front.jpg?t=1511866816"
+  },
+  {
+    "id": 5,
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "year": 2013,
+    "rating": 7.5,
+    "poster": "https://www.film-game.cz/i/?i=0909817_01.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Spider-Man: Brand New Day",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 8.0,
+    "poster": "https://cdn3.am730.com.hk/processed/2026-04/1024957/block/multiple_image/3055067/df/01KP60A6NESJBPEBB1HKBCA2VC.jpg?updatedAt=1776170829"
+  },
+  {
+    "id": 7,
+    "title": "Eko",
+    "genre": "Thriller",
+    "year": 2025,
+    "rating": 7.5,
+    "poster": "https://static.toiimg.com/photo/125500637.cms?imgsize=136526"
+  },
+  {
+    "id": 8,
+    "title": "Bethlehem Kudumba Unit",
+    "genre": "Comedy",
+    "year": 2026,
+    "rating": 7.5,
+    "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_eDNk6_M2glUM8MTVOBVJXIuX7JqfZrQR8cHdYEznpw&s=10"
+  },
+  {
+    "id": 9,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "poster": "https://cdn.ome.lt/legacy/images/galerias/Interstellar/Interstellar-Poster-18Set2014-1.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "genre": "Fantasy",
+    "year": 2001,
+    "rating": 7.6,
+    "poster": "https://artofthemovies.co.uk/cdn/shop/products/harry_potter_and_the_sorcerers_stone_ver5_xlg.jpg?v=1641232842"
+  }
+]
